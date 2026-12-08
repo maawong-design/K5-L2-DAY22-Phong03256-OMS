@@ -1,0 +1,6 @@
+Bộ ảnh bài làm Day 22 OMS, ca chiều (class-b).
+Giữ nguyên tên 20 JPEG d22_wb01.jpg đến d22_wb20.jpg khi tạo task CVAT.
+Giải nén ngoài thư mục fork. Ở thư mục repo đề, cài gói theo STUDENT_LAB.md.
+python -m oms_lab install-pack --pack "../class-b-student"
+Giữ nguyên qc/pack_manifest.jsonl khi nộp bài.
+
