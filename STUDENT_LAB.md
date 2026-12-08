@@ -1,10 +1,10 @@
 # Day 22 — Bài lab OMS
 
-Nhóm 4–5 người. Thời gian làm bài 3–4 giờ. Checker báo các vị trí cần xem lại và các lỗi định dạng.
+Cá nhân hoặc nhóm 1–5 người theo xác nhận của giảng viên. Thời gian làm bài 3–4 giờ. Checker báo các vị trí cần xem lại và các lỗi định dạng.
 
 ## Bước 0 — Fork và clone
 
-Một thành viên [fork repo đề](https://github.com/VinUni-AI20k/K5-L23-Day22-OMS) cho cả nhóm. Đặt fork public và đặt tên theo [quy ước](SUBMISSION.md#tên-repo-nộp). Chọn **Code → HTTPS** trên trang fork, sao chép URL rồi chạy `git clone URL_FORK` với URL vừa sao chép. Mở thư mục clone và làm [bước cài đặt](README.md#cài-và-kiểm-tra).
+Người làm bài [fork repo đề](https://github.com/VinUni-AI20k/K5-L23-Day22-OMS) cho cá nhân hoặc cả nhóm. Đặt fork public và đặt tên theo [quy ước](SUBMISSION.md#tên-repo-nộp). Chọn **Code → HTTPS** trên trang fork, sao chép URL rồi chạy `git clone URL_FORK` với URL vừa sao chép. Mở thư mục clone và làm [bước cài đặt](README.md#cài-và-kiểm-tra).
 
 ## Việc cần nộp
 
@@ -47,6 +47,8 @@ Ví dụ, mã ảnh `w01` là `d22_wa01.jpg` cho ca sáng và `d22_wb01.jpg` cho
 
 `w08`, `w11`, `w13`, `w15`, `w17` có người thứ hai gán lại từ ảnh, không mở XML của người thứ nhất cho đến khi cả hai đã export. Reviewer đối chiếu hai bản, chốt vào `exports/after`, ghi bất đồng vào `review_log.csv`.
 Gán pose độc lập lần hai trên `w08`, `w13` và `w20`.
+
+Nếu làm cá nhân, chính người học thực hiện lượt gán thứ hai vào thời điểm khác, trong task/bản riêng và không mở bản lượt đầu trước khi export lượt hai. Mục đích là giữ hai lượt đối chiếu độc lập nhất có thể; sau đó tự review lại từng bất đồng với ảnh gốc và ghi rõ trong báo cáo rằng cả hai lượt do cùng một người thực hiện.
 
 Prelabel cố ý có lỗi. Sửa theo ảnh và guideline, không nộp lại nguyên file đó. Không suy ghế từ vị trí x nếu seat map không cho.
 

@@ -1,31 +1,26 @@
-# Checkpoints Day 22 OMS
+# Day 22 OMS — Trạng thái checkpoint
 
-Các mốc tính từ lúc nhóm bắt đầu làm bài. Xem [trình tự thao tác](STUDENT_LAB.md) và [rubric](RUBRIC.md).
+Trạng thái cập nhật sau khi hoàn thiện annotation và chạy kiểm tra gói. Bài cá nhân của Mai Van Phong, MSSV `2A202603256`, lớp L2 ca chiều.
 
-## CP1 — Setup và calibration, 0–45 phút
+## CP1 — Setup và calibration: hoàn thành
 
-- **Mục tiêu** · Thống nhất seat map, nhãn và trường hợp cần review.
-- **Cần làm** · Fork, tạo môi trường và cài đúng gói ca. Xem 4 ảnh [calibration](STUDENT_LAB.md#calibration-không-nộp), ghi nháp nhận định và đối chiếu guideline. Tạo hai task CVAT cho ảnh bài làm.
-- **Sản phẩm** · Ghi chú calibration dùng trong nhóm. Task OMS có prelabel và 4 job. Task Pose có 8 ảnh đúng phạm vi, chia thành 2 job.
-- **Tự kiểm** · Chạy preflight, kiểm tiền tố ảnh đúng ca, mở ảnh số 11 để kiểm prelabel và thử quyền sửa job, quyền export task.
+- Gói `class-b-student`, manifest 20 ảnh work và seat map S3/S4/S5 đã xác định.
+- Task OMS 84 (20 ảnh, 4 job) và Pose 85 (8 ảnh, 2 job) đã tạo; các job first pass đều completed.
 
-## CP2 — Gán lần đầu, 45–150 phút
+## CP2 — Gán nhãn: annotation hoàn thành, giới hạn cần nêu
 
-- **Mục tiêu** · Gán đúng lớp, thuộc tính và các điểm nhìn thấy của từng người đủ scope.
-- **Cần làm** · Gán OMS và pose song song. Gán độc lập lần hai theo danh sách trong đề.
-- **Sản phẩm** · Hai XML trong `exports/before/` và bản gán độc lập để reviewer đối chiếu.
-- **Tự kiểm** · OMS có 20 ảnh. Pose có 8 ảnh đúng danh sách và mỗi skeleton đã vẽ có đủ 17 ID.
+- First pass đã export: OMS 20 ảnh/40 box; Pose 8 ảnh/10 skeleton.
+- Task đối chiếu OMS 86 và Pose 87 đã gán nhãn, có export after. Job 81/82 đã được đánh dấu completed.
+- Lượt đối chiếu có hỗ trợ AI và first pass đã được xem trước, vì vậy không phải lượt độc lập blind. Cần giữ giới hạn này trong báo cáo.
 
-## CP3 — Review và xuất bản cuối, 150–210 phút
+## CP3 — Review và export cuối: hồ sơ đã tạo, còn chờ xác nhận
 
-- **Mục tiêu** · Giải quyết bất đồng và ghi lý do cho các ca chưa đủ căn cứ.
-- **Cần làm** · Điền phiếu QC, ghi review log, xuất bản sau sửa, chạy checker và so sánh hai lượt.
-- **Sản phẩm** · Hai XML trong `exports/after/`, `qc/qc_form.csv` và `qc/review_log.csv`.
-- **Tự kiểm** · Bản cuối qua schema. Đối chiếu lỗi và cảnh báo với ảnh gốc trước khi đưa ra quyết định.
+- `exports/before/` và `exports/after/` có đủ bốn XML; metadata CVAT đã được strip.
+- Checker cuối: OMS 20 ảnh/41 box, 0 ERROR/9 REVIEW; Pose 8 ảnh/10 skeleton, 0 ERROR/0 REVIEW. Pose có skeleton trên đủ 8/8 ảnh bắt buộc.
+- Phiếu QC đủ 8 dòng; review log có 20 mục, 0 `open`. Booster S3 ở `wb02` đã được gán box `child_seat`; tuổi người bên trái ở `wb03` được ghi nhận là bất định với `can_review=true`.
+- `verify-submission` xác nhận format và schema nhưng vẫn yêu cầu review bằng mắt. Quyết định đề xuất là HOLD cho Coach adjudicate tuổi `wb03`; lượt hai có AI hỗ trợ và không blind, điểm OMS cần đối chiếu gold.
 
-## CP4 — Bàn giao, 210–240 phút
+## CP4 — Bàn giao
 
-- **Mục tiêu** · Coach lấy được đúng bản nhóm nộp và xem lại được bằng chứng.
-- **Cần làm** · Hoàn tất báo cáo, chạy `strip-metadata` và `verify-submission`, tạo tag và nộp theo [SUBMISSION.md](SUBMISSION.md).
-- **Sản phẩm** · Fork public chứa commit gắn tag `day22-submission` và báo cáo của toàn nhóm.
-- **Tự kiểm** · Mở tag khi chưa đăng nhập GitHub để đối chiếu danh sách tệp.
+- Hồ sơ local đã qua kiểm tra format/schema. Đây là gói bàn giao với quyết định đề xuất HOLD, không phải kết luận pass.
+- Theo [SUBMISSION.md](SUBMISSION.md), cần có tag public `day22-submission` và gửi URL fork cùng SHA trên LMS bằng tài khoản sinh viên. Coach quyết định C2 theo gold và adjudicate ca `wb03`; các kết quả này không thể xác nhận từ repo local.

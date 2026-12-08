@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Does every visible person have a person box?,yes,AI-assisted review of all 20 OMS overlays; student visual verification is still pending.,AI-assisted review; Mai Van Phong verification pending
+2,Does every visible child seat have a child_seat box?,yes,Reviewed the visible two-tone padded booster at S3 in d22_wb02.jpg; added the child_seat box to after and synchronized OMS task 84.,AI-assisted review; Mai Van Phong verification pending
+3,Are seat labels consistent with the seat map?,yes,Checker reports no seat-layout or duplicate-seat errors; map is S3 left S4 middle S5 right.,AI-assisted review; Mai Van Phong verification pending
+4,Is age supported and is any uncertain child flagged for review?,no,The left occupant age in d22_wb03.jpg cannot be established confidently; retained can_review=true and recorded the uncertainty as confirmed with a HOLD decision.,AI-assisted review; Mai Van Phong verification pending
+5,Do belt labels match visible evidence?,yes,Low-light or occluded belt cases remain unknown; wb01 was changed to unknown.,AI-assisted review; Mai Van Phong verification pending
+6,Are items distinguished from vehicle parts and seats?,yes,Visible parcels remain item; carrier in wb10 and booster in wb19 were corrected to child_seat.,AI-assisted review; Mai Van Phong verification pending
+7,Do boxes cover visible objects and represent occlusion?,yes,Reviewed OMS overlays and corrected the person box top in wb17; final visual confirmation by student is pending.,AI-assisted review; Mai Van Phong verification pending
+8,Are annotated XML exports saved and structurally valid?,yes,Four XML exports normalize to the required 20 OMS and 8 Pose images; final schema check reports 0 ERROR.,AI-assisted review; Mai Van Phong verification pending

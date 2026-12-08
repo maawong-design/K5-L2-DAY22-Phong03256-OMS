@@ -4,7 +4,9 @@ Học viên làm theo `STUDENT_LAB.md` và `docs/GUIDELINE.md`. File này ghi v�
 
 Những điểm khác plan 60 ảnh / 24 giờ, và những chỗ schema gốc không nói hết.
 
-## Quy mô (giảng viên yêu cầu 3–4 giờ, nhóm 4–5 người)
+## Quy mô plan gốc (3–4 giờ, nhóm 4–5 người)
+
+Theo xác nhận của giảng viên cho người học trong fork này, có thể làm cá nhân hoặc nhóm 1–5 người. Các mốc thời gian và cách chia việc dưới đây mô tả phương án gốc cho nhóm; người làm cá nhân tự thực hiện các vai trò gán nhãn, gán độc lập và review ở các lượt tách biệt.
 
 Plan gốc: 60 ảnh OMS + 18 pose, hoàn thiện trong 24 giờ. Buổi này thu lại để nhóm làm xong trong một buổi thực hành:
 

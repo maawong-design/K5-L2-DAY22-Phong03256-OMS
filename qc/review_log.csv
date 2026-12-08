@@ -1,0 +1,21 @@
+image,issue,status,reason,reviewer
+d22_wb04.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb05.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb08.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb13.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb15.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb17.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb18.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb20.jpg,R_PENDING: can_review is set for child,confirmed,Child visibly occupies a child seat; retain can_review and record the visual basis.,AI-assisted review; student verification pending
+d22_wb03.jpg,Age of left occupant remains uncertain,confirmed,Visual review cannot establish age confidently. Retained the existing child label with can_review=true and recorded a HOLD for Coach adjudication instead of guessing.,AI-assisted review; student verification pending
+d22_wb02.jpg,Previously unboxed padded child booster at S3,fixed,Visual review identifies a separate two-tone booster seat. Added child_seat at S3 to exports/after/oms.xml and imported the final 41-shape annotation into CVAT task 84.,AI-assisted review; student verification pending
+d22_wb10.jpg,Item label on infant carrier,fixed,Visual review shows a handled infant carrier at S3; after label is child_seat.,AI-assisted review; student verification pending
+d22_wb19.jpg,Item label on empty booster,fixed,Visual review shows a red empty booster at S3; after label is child_seat.,AI-assisted review; student verification pending
+d22_wb17.jpg,Person box clipped visible head,fixed,Raised the person box top to include visible hair/head while excluding the seat headrest.,AI-assisted review; student verification pending
+d22_wb01.jpg,Belt evidence insufficient in dark frame,fixed,Changed belt from not_fastened to unknown because shoulder/hip region is not sufficiently observable.,AI-assisted review; student verification pending
+d22_wb15.jpg,Belt labels differ between passes,fixed,No shoulder-to-hip vehicle belt is visible on the adult or child; after labels use not_fastened.,AI-assisted review; student verification pending
+d22_wb08.jpg,First/second-pass box boundaries differ,confirmed,Reviewed overlay and retained second-pass shapes; class and seat counts agree. Pass was AI-assisted and not blind.,AI-assisted review; student verification pending
+d22_wb11.jpg,Second-pass S5 person box is tighter,confirmed,Reviewed visible body and retained second-pass shape. Pass was AI-assisted and not blind.,AI-assisted review; student verification pending
+d22_wb13.jpg,Second-pass infant box includes more visible body,confirmed,Reviewed source image and retained after box. Pass was AI-assisted and not blind.,AI-assisted review; student verification pending
+d22_wb15.jpg,Second-pass child-seat/person boundaries differ,confirmed,Reviewed against source image and retained second-pass boxes. Pass was AI-assisted and not blind.,AI-assisted review; student verification pending
+d22_wb17.jpg,Second-pass person/seat boundaries differ,confirmed,Corrected head crop and retained after box. Pass was AI-assisted and not blind.,AI-assisted review; student verification pending

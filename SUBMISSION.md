@@ -2,7 +2,7 @@
 
 ## Loại bài
 
-Bài nhóm 4–5 thành viên. Mỗi thành viên nộp cùng URL fork của nhóm bằng tài khoản LMS cá nhân.
+Bài cá nhân hoặc nhóm 1–5 thành viên theo xác nhận của giảng viên. Mỗi thành viên nộp cùng URL fork bằng tài khoản LMS cá nhân.
 
 ## Tên repo nộp
 

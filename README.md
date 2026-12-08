@@ -1,6 +1,6 @@
 # Day 22 — OMS annotation lab
 
-Lab K5 L2–L3 về gán nhãn hệ thống giám sát người ngồi trong xe (OMS), làm theo nhóm 4–5 người. Ca sáng dùng `class-a`, ca chiều dùng `class-b`. Nhận gói từ Lab Coach của đúng ca.
+Lab K5 L2–L3 về gán nhãn hệ thống giám sát người ngồi trong xe (OMS), làm cá nhân hoặc nhóm 1–5 người theo xác nhận của giảng viên. Ca sáng dùng `class-a`, ca chiều dùng `class-b`. Nhận gói từ Lab Coach của đúng ca.
 
 Nhóm thực hành gán box, thuộc tính ghế và pose 17 điểm trong CVAT. Nhóm dùng bản gán độc lập, phiếu QC và kết quả trước/sau review để quyết định Release, Hold hoặc Rework.
 
@@ -8,7 +8,7 @@ Bắt đầu bằng [fork và clone](STUDENT_LAB.md#bước-0--fork-và-clone). 
 
 | Tài liệu | Việc |
 |---|---|
-| [STUDENT_LAB.md](STUDENT_LAB.md) | đề bài 3–4 giờ, nhóm 4–5 người |
+| [STUDENT_LAB.md](STUDENT_LAB.md) | đề bài 3–4 giờ, cá nhân hoặc nhóm 1–5 người theo xác nhận của giảng viên |
 | [SUBMISSION.md](SUBMISSION.md) | tên repo, tệp cần nộp và kênh LMS |
 | [CHECKPOINTS.md](CHECKPOINTS.md) | sản phẩm và cách tự kiểm theo từng mốc |
 | [RUBRIC.md](RUBRIC.md) | tiêu chí, điểm và điều kiện chấm |
